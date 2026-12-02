@@ -4,6 +4,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 ### Changed
+- `pyproject.toml`, `uv.lock`, `requirements.txt`: moves acidbase from its `v0.3.2` tag to `v0.3.3`.
+  Its shared command group joins each command's first help paragraph into one line before listing it, so a description wrapped in the source wraps at the terminal's edge, aligned under the description column, instead of breaking where the source line ended.
 - `pyproject.toml`, `uv.lock`: moves acidbase from its `v0.3.0` tag to `v0.3.2`.
   Its shared command group prints `--help` at the terminal's full width instead of Click's 80 columns, and subgroups declared with `@cli.group(...)` now share it, so no listing cuts a description at 45 characters.
 - `pyproject.toml`: the project description replaces the `uv init` placeholder.
